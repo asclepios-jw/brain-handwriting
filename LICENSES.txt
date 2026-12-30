@@ -1,6 +1,6 @@
 뇌 신호가 쓰는 글씨 - 가져다 쓴 것과 이용 조건
 
-1. 뇌 신호와 글자 견본에서 얻은 값 (data.js)
+1. 뇌 신호와 글자 견본에서 얻은 값 (data.js, more.js)
    Francis Willett, Donald Avansino, Leigh Hochberg, Jaimie Henderson, Krishna Shenoy, Data from: High-performance brain-to-text communication via handwriting, Dryad (2021). https://doi.org/10.5061/dryad.wh70rxwmv
    CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
 2. 화면 글꼴 (SIL Open Font License 1.1)
